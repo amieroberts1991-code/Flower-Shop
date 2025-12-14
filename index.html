@@ -1,0 +1,508 @@
+<!doctype html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flowers on Main | Affordable luxury, one stem at a time</title>
+  <meta name="description" content="Flowers on Main in Okemah, OK — affordable luxury floral designs with a focus on funerals, sympathy, and unique arrangements." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top announcement bar -->
+  <div class="announce">
+    <div class="container announce__inner">
+      <span class="announce__badge">Okemah / Okfuskee County</span>
+      <span class="announce__text">Inside Custom Creations &amp; Consignment • 211 W Broadway, Okemah, OK 74859</span>
+      <a class="announce__link" href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Flowers on Main">
+        <img class="brand__mark" src="assets/logo.png" alt="Flowers on Main logo" />
+        <div class="brand__text">
+          <span class="brand__name">Flowers on Main</span>
+          <span class="brand__tag">Affordable luxury, one stem at a time</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#funeral">Funeral</a>
+        <a href="#custom">Custom</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#policies">Policies</a>
+        <a class="nav__cta" href="#contact">Contact</a>
+      </nav>
+
+      <button class="navToggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div class="mobileNav" id="mobileNav" aria-hidden="true">
+      <a href="#shop">Shop</a>
+      <a href="#funeral">Funeral</a>
+      <a href="#custom">Custom</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#policies">Policies</a>
+      <a href="#contact">Contact</a>
+      <div class="mobileNav__quick">
+        <a class="btn btn--gold" href="tel:5395778929">Call</a>
+        <a class="btn btn--ghost" href="sms:5395778929">Text</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="kicker">Moody. Classic. Elegant.</p>
+          <h1>Floral designs made to feel like <span class="gold">home</span> — and honor the moments that matter.</h1>
+          <p class="subhead">
+            Visual-first shopping. Quick requests. Personal confirmation by phone/text before anything is finalized.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#shop">Browse arrangements</a>
+            <a class="btn btn--ghost" href="#funeral">Funeral arrangements</a>
+            <a class="btn btn--soft" href="#custom">Request a custom design</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="metaCard">
+              <span class="metaCard__label">Hours</span>
+              <span class="metaCard__value">Mon–Fri 10–6 • Sat 9–4</span>
+              <span class="metaCard__hint">Flexible when possible</span>
+            </div>
+            <div class="metaCard">
+              <span class="metaCard__label">Delivery</span>
+              <span class="metaCard__value">Free in town</span>
+              <span class="metaCard__hint">$8 up to 20 miles outside city limits</span>
+            </div>
+            <div class="metaCard">
+              <span class="metaCard__label">Call / Text</span>
+              <span class="metaCard__value"><a href="tel:5395778929">539-577-8929</a></span>
+              <span class="metaCard__hint">Fastest response</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="frame">
+            <img src="assets/hero.jpg" alt="Moody luxury floral arrangement inspiration" />
+          </div>
+          <div class="hero__chips" aria-hidden="true">
+            <span class="chip">Funeral focus</span>
+            <span class="chip">Unique designs</span>
+            <span class="chip">Moody hues + gold</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop / Categories -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>Shop by category</h2>
+          <p>Browse visuals first — then request what you want. “Starting at” pricing keeps it simple.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card">
+            <img src="assets/cat-everyday.jpg" alt="Everyday bouquet" />
+            <div class="card__body">
+              <h3>Everyday Bouquets</h3>
+              <p class="muted">Fresh, classic, and gift-ready.</p>
+              <div class="card__row">
+                <span class="priceTag">Starting at <strong>$45</strong></span>
+                <a class="link" href="#custom" data-prefill="Everyday Bouquet">Request</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--featured">
+            <img src="assets/cat-funeral.jpg" alt="Sympathy and funeral arrangement" />
+            <div class="card__body">
+              <h3>Funeral & Sympathy</h3>
+              <p class="muted">Wreaths, standing sprays, casket sprays, hearts, crosses, vase arrangements.</p>
+              <div class="card__row">
+                <span class="priceTag">Starting at <strong>$85</strong></span>
+                <a class="link" href="#funeral">Get a quote</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/cat-birthday.jpg" alt="Birthday or anniversary flowers" />
+            <div class="card__body">
+              <h3>Birthday / Anniversary</h3>
+              <p class="muted">Soft romance or bold statement — your pick.</p>
+              <div class="card__row">
+                <span class="priceTag">Starting at <strong>$55</strong></span>
+                <a class="link" href="#custom" data-prefill="Birthday/Anniversary">Request</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/cat-seasonal.jpg" alt="Seasonal holiday florals" />
+            <div class="card__body">
+              <h3>Seasonal / Holiday</h3>
+              <p class="muted">Moody greens, deep pinks, touches of gold.</p>
+              <div class="card__row">
+                <span class="priceTag">Starting at <strong>$50</strong></span>
+                <a class="link" href="#custom" data-prefill="Seasonal/Holiday">Request</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/cat-wedding.jpg" alt="Wedding florals" />
+            <div class="card__body">
+              <h3>Weddings & Events</h3>
+              <p class="muted">Weddings, parties, graduations, special events.</p>
+              <div class="card__row">
+                <span class="priceTag">Starting at <strong>$250</strong></span>
+                <a class="link" href="#custom" data-prefill="Wedding/Event">Request</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/cat-balloons.jpg" alt="High style balloons with bows and ribbon" />
+            <div class="card__body">
+              <h3>High-Style Balloons</h3>
+              <p class="muted">Not typical mylar — bows, luxe ribbon, and style.</p>
+              <div class="card__row">
+                <span class="priceTag">Starting at <strong>$35</strong></span>
+                <a class="link" href="#custom" data-prefill="High-Style Balloons">Request</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funeral highlight -->
+    <section class="section section--dark" id="funeral">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>Funeral arrangements</h2>
+            <p class="muted">
+              When time matters, keep it simple: send the details and I’ll confirm quickly.
+              Delivery to funeral homes is available.
+            </p>
+
+            <ul class="bullets">
+              <li>Wreaths • Standing sprays • Casket sprays</li>
+              <li>Hearts • Crosses • Vase arrangements</li>
+              <li>Free delivery in town; $8 up to 20 miles outside city limits (unless otherwise discussed)</li>
+            </ul>
+
+            <div class="miniActions">
+              <a class="btn btn--gold" href="#funeralQuote">Request a funeral quote</a>
+              <a class="btn btn--ghost" href="tel:5395778929">Call now</a>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 id="funeralQuote">Funeral quote form</h3>
+
+            <form class="form" id="funeralForm" novalidate>
+              <div class="fieldRow">
+                <label>
+                  Full name
+                  <input type="text" name="fullName" autocomplete="name" required />
+                </label>
+                <label>
+                  Phone
+                  <input type="tel" name="phone" autocomplete="tel" required />
+                </label>
+              </div>
+
+              <div class="fieldRow">
+                <label>
+                  Date of service
+                  <input type="date" name="serviceDate" required />
+                </label>
+                <label>
+                  Date of viewing (optional)
+                  <input type="date" name="viewingDate" />
+                </label>
+              </div>
+
+              <label>
+                Type of arrangement needed
+                <select name="arrangementType" required>
+                  <option value="" selected disabled>Select one</option>
+                  <option>Wreath</option>
+                  <option>Standing spray</option>
+                  <option>Casket spray</option>
+                  <option>Heart</option>
+                  <option>Cross</option>
+                  <option>Vase arrangement</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <div class="fieldRow">
+                <label>
+                  Colors preferred
+                  <input type="text" name="colors" placeholder="Example: white + greenery, deep pink + gold accents" required />
+                </label>
+                <label>
+                  Budget range
+                  <input type="text" name="budget" placeholder="Example: $100–$175" required />
+                </label>
+              </div>
+
+              <div class="fieldRow">
+                <label>
+                  Delivery or pickup
+                  <select name="deliveryOrPickup" required>
+                    <option value="" selected disabled>Select one</option>
+                    <option>Delivery</option>
+                    <option>Pickup</option>
+                  </select>
+                </label>
+                <label>
+                  Delivery location (if delivery)
+                  <input type="text" name="deliveryLocation" placeholder="Funeral home / address" />
+                </label>
+              </div>
+
+              <label>
+                Notes / special requests
+                <textarea name="notes" rows="4" placeholder="Names, ribbon text, flower requests, anything important."></textarea>
+              </label>
+
+              <div class="form__actions">
+                <button class="btn btn--gold" type="submit">Send quote request</button>
+                <a class="btn btn--ghost" href="sms:5395778929">Or text us</a>
+              </div>
+
+              <p class="form__fineprint">
+                Form sends to email for approval/confirmation. If it’s urgent, call or text: <a href="tel:5395778929">539-577-8929</a>.
+              </p>
+
+              <div class="form__toast" id="funeralToast" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom orders -->
+    <section class="section" id="custom">
+      <div class="container">
+        <div class="split split--reverse">
+          <div>
+            <h2>Custom orders</h2>
+            <p class="muted">
+              Tell us your preferred colors, budget, delivery date, and drop inspiration photos — we’ll confirm details with you.
+            </p>
+
+            <div class="pillRow" aria-hidden="true">
+              <span class="pill">Preferred colors</span>
+              <span class="pill">Budget</span>
+              <span class="pill">Delivery date</span>
+              <span class="pill">Inspiration photos</span>
+              <span class="pill">Notes</span>
+            </div>
+
+            <div class="noteCard">
+              <h3>Design style</h3>
+              <p class="muted">
+                Soft &amp; romantic + elegant &amp; classic with Irish/British/European influence,
+                using moody blues/greens, deep pink, and gold accents.
+              </p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Request a custom order</h3>
+
+            <form class="form" id="customForm" novalidate>
+              <div class="fieldRow">
+                <label>
+                  Full name
+                  <input type="text" name="fullName" autocomplete="name" required />
+                </label>
+                <label>
+                  Phone
+                  <input type="tel" name="phone" autocomplete="tel" required />
+                </label>
+              </div>
+
+              <div class="fieldRow">
+                <label>
+                  Email (optional)
+                  <input type="email" name="email" autocomplete="email" />
+                </label>
+                <label>
+                  Category
+                  <input type="text" name="category" id="customCategory" placeholder="Example: Birthday, Sympathy, Wedding" required />
+                </label>
+              </div>
+
+              <div class="fieldRow">
+                <label>
+                  Preferred colors
+                  <input type="text" name="colors" required />
+                </label>
+                <label>
+                  Budget
+                  <input type="text" name="budget" required />
+                </label>
+              </div>
+
+              <div class="fieldRow">
+                <label>
+                  Delivery date
+                  <input type="date" name="deliveryDate" required />
+                </label>
+                <label>
+                  Delivery or pickup
+                  <select name="deliveryOrPickup" required>
+                    <option value="" selected disabled>Select one</option>
+                    <option>Delivery</option>
+                    <option>Pickup</option>
+                  </select>
+                </label>
+              </div>
+
+              <label>
+                Inspiration links (optional)
+                <input type="url" name="inspiration" placeholder="Paste Pinterest/Instagram link(s) if you have them" />
+              </label>
+
+              <label>
+                Notes / requests
+                <textarea name="notes" rows="4"></textarea>
+              </label>
+
+              <div class="form__actions">
+                <button class="btn btn--gold" type="submit">Send request</button>
+                <a class="btn btn--ghost" href="sms:5395778929">Text instead</a>
+              </div>
+
+              <div class="form__toast" id="customToast" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>Gallery</h2>
+          <p>Swap these placeholder images with your real work photos.</p>
+        </div>
+
+        <div class="masonry">
+          <img src="assets/g1.jpg" alt="Floral arrangement photo 1" />
+          <img src="assets/g2.jpg" alt="Floral arrangement photo 2" />
+          <img src="assets/g3.jpg" alt="Floral arrangement photo 3" />
+          <img src="assets/g4.jpg" alt="Floral arrangement photo 4" />
+          <img src="assets/g5.jpg" alt="Floral arrangement photo 5" />
+          <img src="assets/g6.jpg" alt="Floral arrangement photo 6" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials + quick items -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>What customers say</h2>
+            <p class="muted">Drop real testimonials in these cards (or hide this section until you have them).</p>
+
+            <div class="quoteGrid">
+              <figure class="quote">
+                <blockquote>“Absolutely beautiful — better than I imagined.”</blockquote>
+                <figcaption>— Customer name</figcaption>
+              </figure>
+              <figure class="quote">
+                <blockquote>“Kind, quick, and the details were perfect.”</blockquote>
+                <figcaption>— Customer name</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Quick-order favorites</h3>
+            <p class="muted">List items you can make quickly for last-minute needs.</p>
+            <ul class="checklist">
+              <li>Classic rose bouquet</li>
+              <li>Greenery + white sympathy vase</li>
+              <li>Seasonal designer’s choice</li>
+              <li>High-style balloon add-on</li>
+            </ul>
+            <a class="btn btn--gold" href="#custom">Request one</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policies -->
+    <section class="section" id="policies">
+      <div class="container">
+        <div class="sectionHead">
+          <h2>Policies</h2>
+          <p>Clear, simple, and visible (no huge paragraphs).</p>
+        </div>
+
+        <div class="grid policyGrid">
+          <div class="policy">
+            <h3>Delivery</h3>
+            <p class="muted">Free in town. Outside city limits: $8 up to 20 miles (unless otherwise discussed).</p>
+          </div>
+          <div class="policy">
+            <h3>Delivery attempts</h3>
+            <p class="muted">We attempt delivery twice. After that, an additional delivery charge applies.</p>
+          </div>
+          <div class="policy">
+            <h3>Cancellation / refunds</h3>
+            <p class="muted">Cancellation must be 8 hours prior to delivery. Refunds are at owner’s discretion.</p>
+          </div>
+          <div class="policy">
+            <h3>Payments</h3>
+            <p class="muted">Orders are confirmed personally by phone/text. Payment details are handled after confirmation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--dark" id="contact">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>Contact</h2>
+            <p class="muted">Call, text, or send a message — we’ll get you taken care of.</p>
+
+            <div class="contactCards">
+              <a class="contactCard" href="tel:5395778929">
+                <span class="contactCard__label">Phone</span>
+                <span class="contactCard__value">539-577-8929</span>
+              </a>
+
+              <a class="contactCard" href="mailto:flowersonmain74859@gmail.com">
+   
